@@ -1,0 +1,6 @@
+Lista de compras para cena
+- Refresco
+- Vino
+- Botana
+- Quesos
+- Vasos
