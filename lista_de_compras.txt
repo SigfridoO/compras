@@ -2,8 +2,8 @@ Lista de compras para cena
 - Refresco
 - Vino
 - Botana
-- Quesos
+- Servilletas
 - Vasos
 - Cubiertos
 
-Se hará en un restaurante
+Se hará en un restaurante a las 13:00
