@@ -4,3 +4,6 @@ Lista de compras para cena
 - Botana
 - Quesos
 - Vasos
+- Cubiertos
+
+Se hará en un restaurante
